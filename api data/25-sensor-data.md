@@ -20,21 +20,21 @@ for vet-supplied values).
 
 ## 25.1 Manual readings
 
-| # | Device (serialNumber) | Animal at that time | recordedAt | metrics | Note |
-|---|---|---|---|---|---|
-| S01 | CT2-26-0001 | Lali | 2026-11-28T06:00:00+06:00 | ruminationMinutes 470 · activityScore 62 · steps 3150 · batteryLevel 91 | — |
-| S02 | CT2-26-0001 | Lali | 2026-11-29T06:00:00+06:00 | ruminationMinutes 485 · activityScore 65 · steps 3320 · batteryLevel 90 | — |
-| S03 | CT2-26-0002 | Shonali | 2026-11-29T06:00:00+06:00 | ruminationMinutes 455 · activityScore 58 · steps 2980 · batteryLevel 87 | — |
-| S04 | CT2-26-0002 | Shonali | 2026-11-30T06:00:00+06:00 | ruminationMinutes 360 · activityScore 44 · steps 2210 · batteryLevel 86 | Rumination down: matches the udder problem seen on 29 Nov |
-| S05 | CT2-26-0003 | Sheuli | 2026-11-28T06:00:00+06:00 | ruminationMinutes 410 · activityScore 81 · steps 4620 · batteryLevel 15 | Restless before calving; low battery raises a battery alert |
-| S06 | RB1-26-1001 | Moyna | 2026-11-28T08:00:00+06:00 | bodyTemperature 38.6 | — |
-| S07 | RB1-26-1001 | Moyna | 2026-11-29T08:00:00+06:00 | bodyTemperature 38.7 | — |
-| S08 | RB1-26-1002 | Champa | 2026-11-29T08:00:00+06:00 | bodyTemperature 38.5 | — |
-| S09 | RB1-26-1002 | Champa | 2026-11-30T08:00:00+06:00 | bodyTemperature 37.9 | A drop of about 0.5 °C often comes a day before calving |
-| S10 | TV3-26-0303 | Tuni | 2026-11-28T07:00:00+06:00 | bodyTemperature 39.2 | Normal for a calf |
-| S11 | MF20-26-0007 | Lali | 2026-11-29T06:30:00+06:00 | milkYield 7.2 | Same as milk record MR07 |
-| S12 | MF20-26-0007 | Lali | 2026-11-29T18:30:00+06:00 | milkYield 5.6 | Same as milk record MR08 |
-| S13 | WM15-26-0011 | Bijli | 2026-11-29T20:00:00+06:00 | waterIntake 48 | Day total from the trough meter |
+| #   | Device (serialNumber) | Animal at that time | recordedAt                | metrics                                                                 | Note                                                        |
+| --- | --------------------- | ------------------- | ------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------- |
+| S01 | CT2-26-0001           | Lali                | 2026-11-28T06:00:00+06:00 | ruminationMinutes 470 · activityScore 62 · steps 3150 · batteryLevel 91 | —                                                           |
+| S02 | CT2-26-0001           | Lali                | 2026-11-29T06:00:00+06:00 | ruminationMinutes 485 · activityScore 65 · steps 3320 · batteryLevel 90 | —                                                           |
+| S03 | CT2-26-0002           | Shonali             | 2026-11-29T06:00:00+06:00 | ruminationMinutes 455 · activityScore 58 · steps 2980 · batteryLevel 87 | —                                                           |
+| S04 | CT2-26-0002           | Shonali             | 2026-11-30T06:00:00+06:00 | ruminationMinutes 360 · activityScore 44 · steps 2210 · batteryLevel 86 | Rumination down: matches the udder problem seen on 29 Nov   |
+| S05 | CT2-26-0003           | Sheuli              | 2026-11-28T06:00:00+06:00 | ruminationMinutes 410 · activityScore 81 · steps 4620 · batteryLevel 15 | Restless before calving; low battery raises a battery alert |
+| S06 | RB1-26-1001           | Moyna               | 2026-11-28T08:00:00+06:00 | bodyTemperature 38.6                                                    | —                                                           |
+| S07 | RB1-26-1001           | Moyna               | 2026-11-29T08:00:00+06:00 | bodyTemperature 38.7                                                    | —                                                           |
+| S08 | RB1-26-1002           | Champa              | 2026-11-29T08:00:00+06:00 | bodyTemperature 38.5                                                    | —                                                           |
+| S09 | RB1-26-1002           | Champa              | 2026-11-30T08:00:00+06:00 | bodyTemperature 37.9                                                    | A drop of about 0.5 °C often comes a day before calving     |
+| S10 | TV3-26-0303           | Tuni                | 2026-11-28T07:00:00+06:00 | bodyTemperature 39.2                                                    | Normal for a calf                                           |
+| S11 | MF20-26-0007          | Lali                | 2026-11-29T06:30:00+06:00 | milkYield 7.2                                                           | Same as milk record MR07                                    |
+| S12 | MF20-26-0007          | Lali                | 2026-11-29T18:30:00+06:00 | milkYield 5.6                                                           | Same as milk record MR08                                    |
+| S13 | WM15-26-0011          | Bijli               | 2026-11-29T20:00:00+06:00 | waterIntake 48                                                          | Day total from the trough meter                             |
 
 API example (S01):
 
@@ -65,10 +65,10 @@ exists at this moment" conflict.
 
 ## Optional checks
 
-| Check | Expected |
-|---|---|
-| Enter S01 again | 409: this device already has a reading at this moment |
-| `ruminationMinutes: 1500` | refused: more minutes than a day has |
-| `recordedAt` tomorrow | refused: in the future |
+| Check                      | Expected                                                             |
+| -------------------------- | -------------------------------------------------------------------- |
+| Enter S01 again            | 409: this device already has a reading at this moment                |
+| `ruminationMinutes: 1500`  | refused: more minutes than a day has                                 |
+| `recordedAt` tomorrow      | refused: in the future                                               |
 | Trends → Lali, last 7 days | rumination and activity charts with a gap where nothing was recorded |
-| Notifications | a low-battery notice for CT2-26-0003 |
+| Notifications              | a low-battery notice for CT2-26-0003                                 |

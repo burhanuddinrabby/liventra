@@ -124,16 +124,16 @@ API example (T01):
 Treatment page → **Record medicine usage** · API `POST …/treatments/:id/consume-inventory`. `quantity` is in the stock
 item's unit (ml, piece, packet); stock is taken first-expiry-first-out.
 
-| Treatment | medicine | quantity (stock unit) | remarks |
-|---|---|---|---|
-| T01 Mala | Oxytetracycline 20% LA Injection | 105 ml | Three injections of 35 ml |
-| T01 Mala | Meloxicam 0.5% Injection | 9 ml | — |
-| T02 Sultan | Anti-Bloat Oral Liquid | 100 ml | — |
-| T03 Rupali | Triclabendazole 900 mg Bolus | 3 piece | — |
-| T04 Moyna | Calcium Borogluconate 25% Injection | 400 ml | — |
-| T05 Chandni | Diminazene Aceturate Injection | 3 packet | — |
-| T06 Babu | Meloxicam 0.5% Injection | 7.5 ml | 3 days × 2.5 ml |
-| T09 Raja | Diminazene Aceturate Injection | 5 packet | — |
+| Treatment   | medicine                            | quantity (stock unit) | remarks                   |
+| ----------- | ----------------------------------- | --------------------- | ------------------------- |
+| T01 Mala    | Oxytetracycline 20% LA Injection    | 105 ml                | Three injections of 35 ml |
+| T01 Mala    | Meloxicam 0.5% Injection            | 9 ml                  | —                         |
+| T02 Sultan  | Anti-Bloat Oral Liquid              | 100 ml                | —                         |
+| T03 Rupali  | Triclabendazole 900 mg Bolus        | 3 piece               | —                         |
+| T04 Moyna   | Calcium Borogluconate 25% Injection | 400 ml                | —                         |
+| T05 Chandni | Diminazene Aceturate Injection      | 3 packet              | —                         |
+| T06 Babu    | Meloxicam 0.5% Injection            | 7.5 ml                | 3 days × 2.5 ml           |
+| T09 Raja    | Diminazene Aceturate Injection      | 5 packet              | —                         |
 
 ```json
 { "items": [ { "medicineId": "<_id of Oxytetracycline 20% LA Injection>", "quantity": 105 } ], "remarks": "Three injections of 35 ml" }
@@ -145,23 +145,23 @@ Paracetamol is not stocked on this farm, so its lines are not drawn from stock.
 
 Treatment page → status buttons · API `PATCH …/treatments/:id/status`.
 
-| Treatment | status | completedDate | remarks | restoreStock |
-|---|---|---|---|---|
-| T02 Sultan | Recovered | 2026-11-12 | Belly soft again after one drench | — |
-| T03 Rupali | Recovered | 2026-11-25 | Dung sample clear at follow-up | — |
-| T04 Moyna | Recovered | 2026-11-03 | Standing and eating the same day | — |
-| T05 Chandni | Recovered | 2026-11-11 | Fever gone, urine clear | — |
-| T06 Babu | Recovered | 2026-11-24 | Nodules drying, eating well | — |
-| T07 Dhola | Referred | — | Referred to the Upazila Veterinary Hospital, Savar, for udder drainage | — |
-| T11 Shapla | Cancelled | — | Entered for the wrong cow | — (no stock was drawn) |
+| Treatment   | status    | completedDate | remarks                                                                | restoreStock           |
+| ----------- | --------- | ------------- | ---------------------------------------------------------------------- | ---------------------- |
+| T02 Sultan  | Recovered | 2026-11-12    | Belly soft again after one drench                                      | —                      |
+| T03 Rupali  | Recovered | 2026-11-25    | Dung sample clear at follow-up                                         | —                      |
+| T04 Moyna   | Recovered | 2026-11-03    | Standing and eating the same day                                       | —                      |
+| T05 Chandni | Recovered | 2026-11-11    | Fever gone, urine clear                                                | —                      |
+| T06 Babu    | Recovered | 2026-11-24    | Nodules drying, eating well                                            | —                      |
+| T07 Dhola   | Referred  | —             | Referred to the Upazila Veterinary Hospital, Savar, for udder drainage | —                      |
+| T11 Shapla  | Cancelled | —             | Entered for the wrong cow                                              | — (no stock was drawn) |
 
 T01, T08, T09 and T10 stay **Ongoing**. T01's and T09's follow-up dates have passed, so they show as overdue follow-ups.
 
 ## Optional checks
 
-| Check | Expected |
-|---|---|
-| Md. Jamal Uddin (Worker) enters T07 alone, with `treatedBy` left empty | refused: Penicillin-Streptomycin needs a prescriber |
-| Mala's animal profile | health status Under Treatment; withdrawal banner until 28 days after the last dose |
-| Delete T02 | refused: only Ongoing / Cancelled treatments with no stock movement can be deleted |
-| Treatment dashboard | top diseases: Mastitis, Babesiosis, Lumpy Skin Disease, Fascioliasis, Bloat |
+| Check                                                                  | Expected                                                                           |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| Md. Jamal Uddin (Worker) enters T07 alone, with `treatedBy` left empty | refused: Penicillin-Streptomycin needs a prescriber                                |
+| Mala's animal profile                                                  | health status Under Treatment; withdrawal banner until 28 days after the last dose |
+| Delete T02                                                             | refused: only Ongoing / Cancelled treatments with no stock movement can be deleted |
+| Treatment dashboard                                                    | top diseases: Mastitis, Babesiosis, Lumpy Skin Disease, Fascioliasis, Bloat        |

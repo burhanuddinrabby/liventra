@@ -14,20 +14,20 @@ does not map to a formula stage (pregnant cows, bulls) or its purpose differs fr
 
 `status`: `Confirmed` (the plan in use; it replaces the animal's previous plan) or `Draft`.
 
-| # | animalId | formulaId | stage | purpose | season | milkYield (L/day) | targetADG (kg/day) | status |
-|---|---|---|---|---|---|---|---|---|
-| R01 | Lali (SDF-001) | HF Cross Lactating – Winter (12 L) | Lactating | Milk Production | Winter | 13 | — | Confirmed |
-| R02 | Shonali (SDF-002) | HF Cross Lactating – Winter (12 L) | Lactating | Milk Production | Winter | 12 | — | Confirmed |
-| R03 | Moyna (SDF-003) | Sahiwal Cross Lactating – Winter (7 L) | Lactating | Milk Production | Winter | 7 | — | Confirmed |
-| R04 | Bijli (SDF-014) | Munshiganj Lactating – Winter (3 L) | Lactating | Milk Production | Winter | 3 | — | Confirmed |
-| R05 | Dhola (SDF-005) | HF Cross Dry Cow – Winter | Dry | Maintenance | Winter | — | — | Confirmed |
-| R06 | Pori (SDF-007) | HF Cross Heifer Growth – Winter | Heifer | Growth | Winter | — | 0.5 | Confirmed |
-| R07 | Tuni (SDF-009) | HF Cross Calf Starter – All Season | Calf | Growth | All Season | — | 0.5 | Confirmed |
-| R08 | Babu (SDF-010) | HF Cross Calf Starter – All Season | Calf | Growth | All Season | — | 0.6 | Draft |
-| R09 | Sultan (SDF-012) | Brahman Bull Fattening – Winter | Growing | Growth | Winter | — | 0.9 | Confirmed |
-| R10 | Chandni (SDF-008) | Pabna Heifer Growth – Winter | Heifer | Growth | Winter | — | 0.4 | Confirmed |
-| R11 | Rupali (SDF-006) | RCC Breeding Cow – All Season | Breeding | Breeding | All Season | — | — | Confirmed |
-| R12 | Kalu (SDF-013) | Local Bull Fattening – Winter | Growing | Growth | Winter | — | 0.6 | Confirmed |
+| #   | animalId          | formulaId                              | stage     | purpose         | season     | milkYield (L/day) | targetADG (kg/day) | status    |
+| --- | ----------------- | -------------------------------------- | --------- | --------------- | ---------- | ----------------- | ------------------ | --------- |
+| R01 | Lali (SDF-001)    | HF Cross Lactating – Winter (12 L)     | Lactating | Milk Production | Winter     | 13                | —                  | Confirmed |
+| R02 | Shonali (SDF-002) | HF Cross Lactating – Winter (12 L)     | Lactating | Milk Production | Winter     | 12                | —                  | Confirmed |
+| R03 | Moyna (SDF-003)   | Sahiwal Cross Lactating – Winter (7 L) | Lactating | Milk Production | Winter     | 7                 | —                  | Confirmed |
+| R04 | Bijli (SDF-014)   | Munshiganj Lactating – Winter (3 L)    | Lactating | Milk Production | Winter     | 3                 | —                  | Confirmed |
+| R05 | Dhola (SDF-005)   | HF Cross Dry Cow – Winter              | Dry       | Maintenance     | Winter     | —                 | —                  | Confirmed |
+| R06 | Pori (SDF-007)    | HF Cross Heifer Growth – Winter        | Heifer    | Growth          | Winter     | —                 | 0.5                | Confirmed |
+| R07 | Tuni (SDF-009)    | HF Cross Calf Starter – All Season     | Calf      | Growth          | All Season | —                 | 0.5                | Confirmed |
+| R08 | Babu (SDF-010)    | HF Cross Calf Starter – All Season     | Calf      | Growth          | All Season | —                 | 0.6                | Draft     |
+| R09 | Sultan (SDF-012)  | Brahman Bull Fattening – Winter        | Growing   | Growth          | Winter     | —                 | 0.9                | Confirmed |
+| R10 | Chandni (SDF-008) | Pabna Heifer Growth – Winter           | Heifer    | Growth          | Winter     | —                 | 0.4                | Confirmed |
+| R11 | Rupali (SDF-006)  | RCC Breeding Cow – All Season          | Breeding  | Breeding        | All Season | —                 | —                  | Confirmed |
+| R12 | Kalu (SDF-013)    | Local Bull Fattening – Winter          | Growing   | Growth          | Winter     | —                 | 0.6                | Confirmed |
 
 The plan numbers are `REC-2026-000001` … `REC-2026-000012` in this order.
 
@@ -47,17 +47,17 @@ API example (R01):
 
 ## Review and status changes
 
-| Plan | Who | Action | Body |
-|---|---|---|---|
+| Plan     | Who                             | Action                     | Body                                                                                                                                |
+| -------- | ------------------------------- | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | R01 Lali | Dr. Kamrul Hasan (Veterinarian) | Review → `Expert Approved` | `{ "decision": "Expert Approved", "reviewNote": "Ration fits a fresh cow; raise concentrate by 0.5 kg if milk stays above 13 L." }` |
-| R08 Babu | Nasrin Akter (Manager) | Status → `Rejected` | `{ "status": "Rejected", "reason": "Calf moved to a milk-replacer plan for two more weeks." }` |
+| R08 Babu | Nasrin Akter (Manager)          | Status → `Rejected`        | `{ "status": "Rejected", "reason": "Calf moved to a milk-replacer plan for two more weeks." }`                                      |
 
 API: `PATCH …/feed-recommendations/:id/review` and `PATCH …/feed-recommendations/:id/status`.
 
 ## Optional checks
 
-| Check | Expected |
-|---|---|
+| Check                                       | Expected                                              |
+| ------------------------------------------- | ----------------------------------------------------- |
 | Preview a plan for Tuni without `formulaId` | the server picks "HF Cross Calf Starter – All Season" |
-| Save a second Confirmed plan for Lali | the first one becomes Superseded |
-| Delete R02 | refused: only Drafts can be deleted (Owner only) |
+| Save a second Confirmed plan for Lali       | the first one becomes Superseded                      |
+| Delete R02                                  | refused: only Drafts can be deleted (Owner only)      |

@@ -20,24 +20,24 @@ Summary have no CSV. Each person may make **10 reports per hour**.
 
 `reportFormat` = `PDF` / `Excel` / `CSV` / `JSON`. Leave `filters` empty unless given.
 
-| # | Entered by | reportType | reportFormat | reportName | dateRange from | dateRange to | filters |
-|---|---|---|---|---|---|---|---|
-| RP01 | Md. Abdur Rahim (Owner) | Farm Summary | PDF | Shapla Dairy – November 2026 summary | 2026-11-01 | 2026-11-30 | — |
-| RP02 | Nasrin Akter (Manager) | Animal | Excel | Herd register – November 2026 | 2026-01-01 | 2026-11-30 | — |
-| RP03 | Nasrin Akter (Manager) | Milk | PDF | Milk production – last week of November | 2026-11-24 | 2026-11-30 | — |
-| RP04 | Md. Jamal Uddin (Worker) | Milk | CSV | Morning milk – November | 2026-11-01 | 2026-11-30 | session: `Morning` |
-| RP05 | Nasrin Akter (Manager) | Feed | Excel | Feed use – November 2026 | 2026-11-01 | 2026-11-30 | — |
-| RP06 | Dr. Kamrul Hasan (Veterinarian) | Weight | CSV | Growth check – Oct–Nov 2026 | 2026-10-01 | 2026-11-30 | — |
-| RP07 | Dr. Kamrul Hasan (Veterinarian) | Health | PDF | Herd health – November 2026 | 2026-11-01 | 2026-11-30 | — |
-| RP08 | Dr. Kamrul Hasan (Veterinarian) | Vaccination | PDF | Vaccination register – November 2026 | 2026-11-01 | 2026-11-30 | — |
-| RP09 | Nasrin Akter (Manager) | Treatment | Excel | Treatments – Oct–Nov 2026 | 2026-10-01 | 2026-11-30 | — |
-| RP10 | Tanvir Ahmed (Accountant) | Inventory | Excel | Stock ledger – November 2026 | 2026-11-01 | 2026-11-30 | — |
-| RP11 | Tanvir Ahmed (Accountant) | Expense | CSV | Expenses – November 2026 | 2026-11-01 | 2026-11-30 | — |
-| RP12 | Tanvir Ahmed (Accountant) | Income | PDF | Income – November 2026 | 2026-11-01 | 2026-11-30 | — |
-| RP13 | Md. Abdur Rahim (Owner) | Finance | PDF | Profit and loss – November 2026 | 2026-11-01 | 2026-11-30 | — |
-| RP14 | Md. Abdur Rahim (Owner) | Audit Log | Excel | Change history – Sep–Nov 2026 | 2026-09-01 | 2026-11-30 | — |
-| RP15 | Nasrin Akter (Manager) | Device | PDF | Devices and assignments – November 2026 | 2026-11-01 | 2026-11-30 | — |
-| RP16 | Md. Abdur Rahim (Owner) | Sensor | CSV | Sensor readings – November 2026 | 2026-11-01 | 2026-11-30 | — |
+| #    | Entered by                      | reportType   | reportFormat | reportName                              | dateRange from | dateRange to | filters            |
+| ---- | ------------------------------- | ------------ | ------------ | --------------------------------------- | -------------- | ------------ | ------------------ |
+| RP01 | Md. Abdur Rahim (Owner)         | Farm Summary | PDF          | Shapla Dairy – November 2026 summary    | 2026-11-01     | 2026-11-30   | —                  |
+| RP02 | Nasrin Akter (Manager)          | Animal       | Excel        | Herd register – November 2026           | 2026-01-01     | 2026-11-30   | —                  |
+| RP03 | Nasrin Akter (Manager)          | Milk         | PDF          | Milk production – last week of November | 2026-11-24     | 2026-11-30   | —                  |
+| RP04 | Md. Jamal Uddin (Worker)        | Milk         | CSV          | Morning milk – November                 | 2026-11-01     | 2026-11-30   | session: `Morning` |
+| RP05 | Nasrin Akter (Manager)          | Feed         | Excel        | Feed use – November 2026                | 2026-11-01     | 2026-11-30   | —                  |
+| RP06 | Dr. Kamrul Hasan (Veterinarian) | Weight       | CSV          | Growth check – Oct–Nov 2026             | 2026-10-01     | 2026-11-30   | —                  |
+| RP07 | Dr. Kamrul Hasan (Veterinarian) | Health       | PDF          | Herd health – November 2026             | 2026-11-01     | 2026-11-30   | —                  |
+| RP08 | Dr. Kamrul Hasan (Veterinarian) | Vaccination  | PDF          | Vaccination register – November 2026    | 2026-11-01     | 2026-11-30   | —                  |
+| RP09 | Nasrin Akter (Manager)          | Treatment    | Excel        | Treatments – Oct–Nov 2026               | 2026-10-01     | 2026-11-30   | —                  |
+| RP10 | Tanvir Ahmed (Accountant)       | Inventory    | Excel        | Stock ledger – November 2026            | 2026-11-01     | 2026-11-30   | —                  |
+| RP11 | Tanvir Ahmed (Accountant)       | Expense      | CSV          | Expenses – November 2026                | 2026-11-01     | 2026-11-30   | —                  |
+| RP12 | Tanvir Ahmed (Accountant)       | Income       | PDF          | Income – November 2026                  | 2026-11-01     | 2026-11-30   | —                  |
+| RP13 | Md. Abdur Rahim (Owner)         | Finance      | PDF          | Profit and loss – November 2026         | 2026-11-01     | 2026-11-30   | —                  |
+| RP14 | Md. Abdur Rahim (Owner)         | Audit Log    | Excel        | Change history – Sep–Nov 2026           | 2026-09-01     | 2026-11-30   | —                  |
+| RP15 | Nasrin Akter (Manager)          | Device       | PDF          | Devices and assignments – November 2026 | 2026-11-01     | 2026-11-30   | —                  |
+| RP16 | Md. Abdur Rahim (Owner)         | Sensor       | CSV          | Sensor readings – November 2026         | 2026-11-01     | 2026-11-30   | —                  |
 
 The numbers are `REP-2026-00001` … in the order they are made.
 
@@ -61,18 +61,18 @@ covers the 7 days before) / `Monthly` + `dayOfMonth` (1–28; covers the previou
 Limits: 5 schedules per person per farm, 20 per farm. The working week in Bangladesh starts on **Saturday**, so the
 weekly ones run on Saturday morning.
 
-| # | Created by | name | reportType | reportFormat | frequency | dayOfWeek | dayOfMonth | hour |
-|---|---|---|---|---|---|---|---|---|
-| SC01 | Md. Abdur Rahim (Owner) | Weekly milk report | Milk | PDF | Weekly | 6 | — | 8 |
-| SC02 | Md. Abdur Rahim (Owner) | Monthly farm summary | Farm Summary | PDF | Monthly | — | 1 | 9 |
-| SC03 | Md. Abdur Rahim (Owner) | Monthly profit and loss | Finance | Excel | Monthly | — | 1 | 10 |
-| SC04 | Md. Abdur Rahim (Owner) | Monthly change history | Audit Log | Excel | Monthly | — | 2 | 9 |
-| SC05 | Nasrin Akter (Manager) | Daily milk sheet | Milk | CSV | Daily | — | — | 7 |
-| SC06 | Nasrin Akter (Manager) | Weekly feed use | Feed | Excel | Weekly | 6 | — | 8 |
-| SC07 | Nasrin Akter (Manager) | Monthly stock report | Inventory | Excel | Monthly | — | 1 | 8 |
-| SC08 | Tanvir Ahmed (Accountant) | Weekly expenses | Expense | CSV | Weekly | 6 | — | 18 |
-| SC09 | Tanvir Ahmed (Accountant) | Monthly income | Income | PDF | Monthly | — | 1 | 11 |
-| SC10 | Dr. Kamrul Hasan (Veterinarian) | Weekly vaccination list | Vaccination | PDF | Weekly | 6 | — | 7 |
+| #    | Created by                      | name                    | reportType   | reportFormat | frequency | dayOfWeek | dayOfMonth | hour |
+| ---- | ------------------------------- | ----------------------- | ------------ | ------------ | --------- | --------- | ---------- | ---- |
+| SC01 | Md. Abdur Rahim (Owner)         | Weekly milk report      | Milk         | PDF          | Weekly    | 6         | —          | 8    |
+| SC02 | Md. Abdur Rahim (Owner)         | Monthly farm summary    | Farm Summary | PDF          | Monthly   | —         | 1          | 9    |
+| SC03 | Md. Abdur Rahim (Owner)         | Monthly profit and loss | Finance      | Excel        | Monthly   | —         | 1          | 10   |
+| SC04 | Md. Abdur Rahim (Owner)         | Monthly change history  | Audit Log    | Excel        | Monthly   | —         | 2          | 9    |
+| SC05 | Nasrin Akter (Manager)          | Daily milk sheet        | Milk         | CSV          | Daily     | —         | —          | 7    |
+| SC06 | Nasrin Akter (Manager)          | Weekly feed use         | Feed         | Excel        | Weekly    | 6         | —          | 8    |
+| SC07 | Nasrin Akter (Manager)          | Monthly stock report    | Inventory    | Excel        | Monthly   | —         | 1          | 8    |
+| SC08 | Tanvir Ahmed (Accountant)       | Weekly expenses         | Expense      | CSV          | Weekly    | 6         | —          | 18   |
+| SC09 | Tanvir Ahmed (Accountant)       | Monthly income          | Income       | PDF          | Monthly   | —         | 1          | 11   |
+| SC10 | Dr. Kamrul Hasan (Veterinarian) | Weekly vaccination list | Vaccination  | PDF          | Weekly    | 6         | —          | 7    |
 
 `POST …/report-schedules/preview` with `{ "frequency": "Weekly", "dayOfWeek": 6, "hour": 8 }` shows the next three runs
 and the period each one covers, without saving.
@@ -87,10 +87,10 @@ After saving: **pause** SC04 (`PATCH …/report-schedules/:id` with `{ "isActive
 
 ## Optional checks
 
-| Check | Expected |
-|---|---|
-| Tanvir Ahmed (Accountant) asks for an Animal report | the type is not offered / 403 |
-| Sensor report for 2026-09-01 – 2026-11-30 | refused: more than 31 days |
-| Health report as CSV | refused: Health has no CSV |
-| Md. Jamal Uddin's report list | only his own report (RP04) |
+| Check                                                                     | Expected                        |
+| ------------------------------------------------------------------------- | ------------------------------- |
+| Tanvir Ahmed (Accountant) asks for an Animal report                       | the type is not offered / 403   |
+| Sensor report for 2026-09-01 – 2026-11-30                                 | refused: more than 31 days      |
+| Health report as CSV                                                      | refused: Health has no CSV      |
+| Md. Jamal Uddin's report list                                             | only his own report (RP04)      |
 | Generate a report on Brahmaputra Livestock Research Unit (still in Setup) | refused: the farm is not Active |

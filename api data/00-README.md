@@ -36,35 +36,35 @@ on a later day, move **every** date forward by the same number of days so the ga
 
 ## Sequence
 
-| # | File | What | Entered by |
-|---|---|---|---|
-| 1 | `01-users-auth.md` | 15 user accounts, email verification, 1 platform admin | each user, then the superAdmin |
-| 2 | `02-farms.md` | 10 farms, then activation | farm owners, then the admin |
-| 3 | `03-farm-members.md` | 10 farm memberships with roles | farm owners / managers |
-| 4 | `04-breeds.md` | 11 cattle breeds | admin |
-| 5 | `05-feed-ingredients.md` | 14 feed ingredients | admin |
-| 6 | `06-feed-formulas.md` | 11 feed formulas | admin |
-| 7 | `07-vaccines.md` | 10 vaccines | admin |
-| 8 | `08-diseases.md` | 12 diseases (linked to the vaccines) | admin |
-| 9 | `09-medicines.md` | 13 medicines | admin |
-| 10 | `10-animals.md` | 19 animals on Shapla Dairy Farm | Owner / Manager |
-| 11 | `11-inventory.md` | 24 stock items with opening stock | Owner / Manager |
-| 12 | `12-inventory-transactions.md` | 11 stock movements | Manager / Accountant / Worker |
-| 13 | `13-breedings.md` | 14 breeding events and their check results | Veterinarian |
-| 14 | `14-pregnancies.md` | 10 pregnancies (made by step 13), 2 calvings, 1 abortion, 2 new calves | Veterinarian / Manager |
-| 15 | `15-feed-recommendations.md` | 12 feed plans | Manager |
-| 16 | `16-feed-records.md` | 13 feedings | Workers |
-| 17 | `17-milk-records.md` | 12 milk records + 1 session round | Workers |
-| 18 | `18-weight-records.md` | 13 weighings | Worker |
-| 19 | `19-vaccinations.md` | 14 vaccinations | Veterinarian |
-| 20 | `20-treatments.md` | 11 treatments, medicine use, status changes | Veterinarian |
-| 21 | `21-expenses.md` | 13 expenses (11 manual + 2 stock purchases) | Accountant |
-| 22 | `22-incomes.md` | 10 incomes (milk, manure, subsidy, insurance, animal sale …) | Accountant |
-| 23 | `23-devices.md` | 11 devices | Manager |
-| 24 | `24-device-assignments.md` | 11 device assignments | Manager |
-| 25 | `25-sensor-data.md` | 13 sensor readings + a 5-row CSV import | Veterinarian / Manager |
-| 26 | `26-notifications.md` | 10 farm announcements | Owner / Manager |
-| 27 | `27-reports.md` | 16 reports + 10 report schedules | Owner / Manager / Accountant / Vet / Worker |
+| #   | File                           | What                                                                   | Entered by                                  |
+| --- | ------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------- |
+| 1   | `01-users-auth.md`             | 15 user accounts, email verification, 1 platform admin                 | each user, then the superAdmin              |
+| 2   | `02-farms.md`                  | 10 farms, then activation                                              | farm owners, then the admin                 |
+| 3   | `03-farm-members.md`           | 10 farm memberships with roles                                         | farm owners / managers                      |
+| 4   | `04-breeds.md`                 | 11 cattle breeds                                                       | admin                                       |
+| 5   | `05-feed-ingredients.md`       | 14 feed ingredients                                                    | admin                                       |
+| 6   | `06-feed-formulas.md`          | 11 feed formulas                                                       | admin                                       |
+| 7   | `07-vaccines.md`               | 10 vaccines                                                            | admin                                       |
+| 8   | `08-diseases.md`               | 12 diseases (linked to the vaccines)                                   | admin                                       |
+| 9   | `09-medicines.md`              | 13 medicines                                                           | admin                                       |
+| 10  | `10-animals.md`                | 19 animals on Shapla Dairy Farm                                        | Owner / Manager                             |
+| 11  | `11-inventory.md`              | 24 stock items with opening stock                                      | Owner / Manager                             |
+| 12  | `12-inventory-transactions.md` | 11 stock movements                                                     | Manager / Accountant / Worker               |
+| 13  | `13-breedings.md`              | 14 breeding events and their check results                             | Veterinarian                                |
+| 14  | `14-pregnancies.md`            | 10 pregnancies (made by step 13), 2 calvings, 1 abortion, 2 new calves | Veterinarian / Manager                      |
+| 15  | `15-feed-recommendations.md`   | 12 feed plans                                                          | Manager                                     |
+| 16  | `16-feed-records.md`           | 13 feedings                                                            | Workers                                     |
+| 17  | `17-milk-records.md`           | 12 milk records + 1 session round                                      | Workers                                     |
+| 18  | `18-weight-records.md`         | 13 weighings                                                           | Worker                                      |
+| 19  | `19-vaccinations.md`           | 14 vaccinations                                                        | Veterinarian                                |
+| 20  | `20-treatments.md`             | 11 treatments, medicine use, status changes                            | Veterinarian                                |
+| 21  | `21-expenses.md`               | 13 expenses (11 manual + 2 stock purchases)                            | Accountant                                  |
+| 22  | `22-incomes.md`                | 10 incomes (milk, manure, subsidy, insurance, animal sale …)           | Accountant                                  |
+| 23  | `23-devices.md`                | 11 devices                                                             | Manager                                     |
+| 24  | `24-device-assignments.md`     | 11 device assignments                                                  | Manager                                     |
+| 25  | `25-sensor-data.md`            | 13 sensor readings + a 5-row CSV import                                | Veterinarian / Manager                      |
+| 26  | `26-notifications.md`          | 10 farm announcements                                                  | Owner / Manager                             |
+| 27  | `27-reports.md`                | 16 reports + 10 report schedules                                       | Owner / Manager / Accountant / Vet / Worker |
 
 Steps 13 and 14 come before the daily records on purpose: two cows calve in November, so their milk records only make
 sense after the calvings are entered.
@@ -77,13 +77,13 @@ and **finance** (profit and loss) is worked out from the expenses and incomes.
 Almost all farm data goes into **Shapla Dairy Farm** (Savar, Dhaka), owned by **Md. Abdur Rahim**. Its team is used
 throughout:
 
-| Person | Farm role on Shapla Dairy Farm | Used for |
-|---|---|---|
-| Md. Abdur Rahim | Owner | farm, members, owner-only actions |
-| Nasrin Akter | Manager | animals, stock, plans, devices |
-| Md. Jamal Uddin | Worker | milk, feeding, weight |
-| Shahida Begum | Worker | milk, feeding |
-| Dr. Kamrul Hasan | Veterinarian | breeding, pregnancy, vaccination, treatment |
-| Tanvir Ahmed | Accountant | expenses, incomes, stock purchases |
+| Person           | Farm role on Shapla Dairy Farm | Used for                                    |
+| ---------------- | ------------------------------ | ------------------------------------------- |
+| Md. Abdur Rahim  | Owner                          | farm, members, owner-only actions           |
+| Nasrin Akter     | Manager                        | animals, stock, plans, devices              |
+| Md. Jamal Uddin  | Worker                         | milk, feeding, weight                       |
+| Shahida Begum    | Worker                         | milk, feeding                               |
+| Dr. Kamrul Hasan | Veterinarian                   | breeding, pregnancy, vaccination, treatment |
+| Tanvir Ahmed     | Accountant                     | expenses, incomes, stock purchases          |
 
 The other nine farms exist so that the farm lists, the admin pages and the multi-farm menus have real data.
